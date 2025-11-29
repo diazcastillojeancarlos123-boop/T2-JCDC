@@ -1,0 +1,103 @@
+/* --- Reset / base --- */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f6f6;
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Layout principal --- */
+.container {
+    max-width: 800px;
+    margin-left: 125px;  /* se pega a la izquierda */
+    margin-right: 0;
+}
+
+/* --- Título --- */
+h1 {
+  text-align: left;
+  font-size: 32px;
+  margin: 0 0 22px 0;
+  font-weight: 700;
+}
+
+/* --- Botón pequeño a la izquierda --- */
+#add-task-btn {
+  display: inline-block;
+  margin-left: 5px;      
+  margin-top: 12px;
+  padding: 3px 10px;      /* botón pequeño */
+  font-size: 13px;
+  background: #eee;
+  border: 1px solid #cfcfcf;
+  border-radius: 3px;
+  color: #111;
+  cursor: pointer;
+}
+#add-task-btn:hover { background: #e2e2e2; }
+
+/* --- Secciones --- */
+.tasks-section {
+  margin-top: 28px;
+}
+
+/* Cabeceras de sección */
+.tasks-section > h2 {
+  font-size: 20px;
+  margin: 18px 0;
+}
+
+/* Separador del contenido (la línea horizontal) */
+hr {
+  border: 0;
+  border-top: 1px solid #d7d7d7;
+  margin: 24px 0;
+}
+
+/* --- Lista de tareas --- */
+.task-list {
+  margin-top: 8px;
+  display: block;
+}
+
+/* Cada tarea: barra blanca, ancho completo relativo al container */
+.task-item {
+  display: block;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 12px;      /* tamaño de barra igual a la imagen */
+  margin-bottom: 10px;
+  font-size: 14px;        /* tamaño de texto como en la captura */
+  color: #111;
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+/* Hover sutil */
+.task-item:hover {
+  background: #fafafa;
+}
+
+/* Prioridad dentro de la misma línea (negrita) */
+.priority-tag {
+  font-weight: 700;
+  margin-left: 8px;
+}
+
+/* Tarea completada: fondo verde suave y texto tachado */
+.task-item.completed {
+  background: #e6f9e6;    /* verde suave */
+  text-decoration: line-through;
+  color: #111;
+  border-color: #cfe9cf;
+}
+
+/* Prioridad en tarea completada: mantener visible (no tachar) */
+.task-item.completed .priority-tag {
+  text-decoration: none;
+  font-weight: 700;
+}
+
